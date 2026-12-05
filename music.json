@@ -1,15 +1,6 @@
 {
   "tracks": [
     {
-      "title": "Locked Away",
-      "artist": "Gabzito",
-      "link": "https://www.youtube.com/watch?v=85CLbxM8gQ8",
-      "spotify_id": "0fahUDIRujvV16hAQNtWha",
-      "genres": [
-        "rock"
-      ]
-    },
-    {
       "title": "Okayama",
       "artist": "Les Gordon",
       "link": "https://www.youtube.com/watch?v=vvbEnZxef30",
@@ -25,6 +16,17 @@
       "spotify_id": "070RfXVgYHNn5oHpoup6gf",
       "genres": [
         "electro"
+      ]
+    },
+    {
+      "title": "heureux comme un roi",
+      "artist": "nous étions une armée",
+      "link": "https://www.youtube.com/watch?v=8Tgb6KQteKE",
+      "spotify_id": "7A4HJQDL881kCsh0rRnqIK",
+      "genres": [
+        "alternative",
+        "indie rock",
+        "pop"
       ]
     }
   ]

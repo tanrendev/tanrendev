@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 200" width="830" height="200" role="img" aria-labelledby="t d">
-  <title id="t">Now spinning: Locked Away by Gabzito</title>
+  <title id="t">Now spinning: Okayama by Les Gordon</title>
   <desc id="d">Turntable card: the most played track of the last four weeks.</desc>
   <style>
     .label { transform-origin: 106px 100px; animation: spin 8s linear infinite; }
@@ -80,7 +80,7 @@
     </g>
   </g>
   <text x="226" y="64" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.4" fill="#A4380F">NOW SPINNING</text>
-  <text x="226" y="106" font-family="Bitter, Georgia, 'Times New Roman', serif" font-size="30" font-weight="800" fill="#211B14">Locked Away</text>
-  <text x="226" y="134" font-family="'IBM Plex Sans', -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#6C6256">Gabzito</text>
-  <g><rect x="226" y="150" width="40.4" height="20" rx="5" fill="none" stroke="#D7CDBA"/><text x="246.2" y="164" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6C6256">rock</text></g>
+  <text x="226" y="106" font-family="Bitter, Georgia, 'Times New Roman', serif" font-size="30" font-weight="800" fill="#211B14">Okayama</text>
+  <text x="226" y="134" font-family="'IBM Plex Sans', -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#6C6256">Les Gordon</text>
+  <g><rect x="226" y="150" width="60.2" height="20" rx="5" fill="none" stroke="#D7CDBA"/><text x="256.1" y="164" font-family="'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6C6256">electro</text></g>
 </svg>
