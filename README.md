@@ -33,7 +33,7 @@ Backend systems · Python · application security
 <!-- music:start -->
 <a href="https://www.youtube.com/watch?v=vvbEnZxef30"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/music-primary-dark.svg"><img src="assets/music-primary-light.svg" alt="Now spinning: Okayama by Les Gordon" width="100%"></picture></a>
 <a href="https://www.youtube.com/watch?v=qhsSSufEiQM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/music-row-1-dark.svg"><img src="assets/music-row-1-light.svg" alt="Eriko by Les Gordon" width="100%"></picture></a>
-<a href="https://www.youtube.com/watch?v=8Tgb6KQteKE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/music-row-2-dark.svg"><img src="assets/music-row-2-light.svg" alt="heureux comme un roi by nous étions une armée" width="100%"></picture></a>
+<a href="https://www.youtube.com/watch?v=6IH9cXGXeH0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/music-row-2-dark.svg"><img src="assets/music-row-2-light.svg" alt="Starry Night by Les Gordon" width="100%"></picture></a>
 <!-- music:end -->
 
 #### `// reach`
